@@ -32,11 +32,6 @@ export default function Formulario() {
                     <input type="text" className="campo-texto" required />
                 </div>
 
-                <div className="grupo-entrada">
-                    <label>Seu Contato:</label>
-                    <input type="text" className="campo-texto" required />
-                </div>
-
                 <div className="linha-agrupada">
                     <div className="grupo-entrada">
                         <label>Data:</label>

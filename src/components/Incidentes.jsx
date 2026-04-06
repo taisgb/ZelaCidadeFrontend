@@ -15,6 +15,7 @@ export default function Incidentes() {
     carregarDados();
     }, []);
   return (
+    // Seção principal da página
     <section class="incidentes">
       <h2>Problemas Reportados</h2>
       <div className="container-cards">

@@ -15,8 +15,8 @@ export default function Formulario() {
 
     const enviarDados = async (e) => {
         e.preventDefault(); //Impede o recarregamento da página ao enviar o formulário
-
         
+
     }
 
     return (
